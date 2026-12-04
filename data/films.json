@@ -1,26 +1,6 @@
 {
   "upcoming": [
     {
-      "MOVIE_ID": 1228,
-      "MOVIE_TITLE": "Focker-in-Law",
-      "RELEASE_DATE": "2026-11-25",
-      "PREDICTION_TYPE": "UPCOMING",
-      "PRED_TIER": "MID",
-      "PRED_OW_M": 21.37,
-      "P_LARGE_PCT": 5.9,
-      "BREAKOUT_FLAG": false
-    },
-    {
-      "MOVIE_ID": 1223,
-      "MOVIE_TITLE": "Ebenezer: A Christmas Carol",
-      "RELEASE_DATE": "2026-11-13",
-      "PREDICTION_TYPE": "UPCOMING",
-      "PRED_TIER": "MID",
-      "PRED_OW_M": 19.59,
-      "P_LARGE_PCT": 1.7,
-      "BREAKOUT_FLAG": false
-    },
-    {
       "MOVIE_ID": 1296,
       "MOVIE_TITLE": "Violent Night 2",
       "RELEASE_DATE": "2026-12-04",
@@ -72,6 +52,26 @@
     }
   ],
   "past": [
+    {
+      "MOVIE_ID": 1223,
+      "MOVIE_TITLE": "Ebenezer: A Christmas Carol",
+      "RELEASE_DATE": "2026-11-13",
+      "PREDICTION_TYPE": "RELEASED",
+      "PRED_TIER": "MID",
+      "PRED_OW_M": 19.59,
+      "P_LARGE_PCT": 1.7,
+      "BREAKOUT_FLAG": false
+    },
+    {
+      "MOVIE_ID": 1228,
+      "MOVIE_TITLE": "Focker-in-Law",
+      "RELEASE_DATE": "2026-11-25",
+      "PREDICTION_TYPE": "RELEASED",
+      "PRED_TIER": "MID",
+      "PRED_OW_M": 21.37,
+      "P_LARGE_PCT": 5.9,
+      "BREAKOUT_FLAG": false
+    },
     {
       "MOVIE_ID": 1280,
       "MOVIE_TITLE": "The Hunger Games: Sunrise on the Reaping",
@@ -10760,23 +10760,23 @@
       "MOVIE_ID": 1223,
       "MOVIE_TITLE": "Ebenezer: A Christmas Carol",
       "RELEASE_DATE": "2026-11-13",
-      "PREDICTION_TYPE": "UPCOMING",
+      "PREDICTION_TYPE": "RELEASED",
       "MODEL_VERSION": "V31v7@D3",
       "PRED_TIER": "MID",
-      "ACTUAL_TIER": null,
-      "TIER_HIT": null,
+      "ACTUAL_TIER": "MID",
+      "TIER_HIT": true,
       "PRED_OW_M": 19.59,
-      "ACTUAL_OW_M": null,
+      "ACTUAL_OW_M": 19.01,
       "BEAR_OW_M": 13.48,
       "BASE_OW_M": 19.59,
       "BULL_OW_M": 28.81,
-      "ABS_ERROR_M": null,
+      "ABS_ERROR_M": 0.58,
       "P_SMALL_PCT": 36.7,
       "P_MID_PCT": 61.6,
       "P_LARGE_PCT": 1.7,
       "BREAKOUT_PCT": 1.7,
       "BREAKOUT_FLAG": false,
-      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $19.6M (MID); risk-adjusted $17.2M; range $13.5M to $28.8M. Chance of a $50M+ opening: 2%.",
+      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $19.6M (MID); risk-adjusted $17.2M; range $13.5M to $28.8M. Chance of a $50M+ opening: 2%. Outcome: opened to $19.01M (MID) on 3,535 screens vs $19.59M pred; tier called correctly.",
       "BAYES_OW_M": 17.16
     },
     {
@@ -10806,23 +10806,23 @@
       "MOVIE_ID": 1228,
       "MOVIE_TITLE": "Focker-in-Law",
       "RELEASE_DATE": "2026-11-25",
-      "PREDICTION_TYPE": "UPCOMING",
+      "PREDICTION_TYPE": "RELEASED",
       "MODEL_VERSION": "V31v7@D3",
       "PRED_TIER": "MID",
-      "ACTUAL_TIER": null,
-      "TIER_HIT": null,
+      "ACTUAL_TIER": "MID",
+      "TIER_HIT": true,
       "PRED_OW_M": 21.37,
-      "ACTUAL_OW_M": null,
+      "ACTUAL_OW_M": 25.61,
       "BEAR_OW_M": 14.52,
       "BASE_OW_M": 21.37,
       "BULL_OW_M": 34.99,
-      "ABS_ERROR_M": null,
+      "ABS_ERROR_M": 4.24,
       "P_SMALL_PCT": 40.8,
       "P_MID_PCT": 53.3,
       "P_LARGE_PCT": 5.9,
       "BREAKOUT_PCT": 5.9,
       "BREAKOUT_FLAG": false,
-      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $21.4M (MID); risk-adjusted $20.2M; range $14.5M to $35.0M. Chance of a $50M+ opening: 6%.",
+      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $21.4M (MID); risk-adjusted $20.2M; range $14.5M to $35.0M. Chance of a $50M+ opening: 6%. Outcome: opened to $25.61M (MID) on 3,382 screens vs $21.37M pred; tier called correctly.",
       "BAYES_OW_M": 20.17
     },
     {
