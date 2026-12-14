@@ -1,16 +1,6 @@
 {
   "upcoming": [
     {
-      "MOVIE_ID": 1296,
-      "MOVIE_TITLE": "Violent Night 2",
-      "RELEASE_DATE": "2026-12-04",
-      "PREDICTION_TYPE": "UPCOMING",
-      "PRED_TIER": "SMALL",
-      "PRED_OW_M": 8.41,
-      "P_LARGE_PCT": 1.5,
-      "BREAKOUT_FLAG": false
-    },
-    {
       "MOVIE_ID": 1214,
       "MOVIE_TITLE": "Avengers: Doomsday",
       "RELEASE_DATE": "2026-12-18",
@@ -52,6 +42,16 @@
     }
   ],
   "past": [
+    {
+      "MOVIE_ID": 1296,
+      "MOVIE_TITLE": "Violent Night 2",
+      "RELEASE_DATE": "2026-12-04",
+      "PREDICTION_TYPE": "RELEASED",
+      "PRED_TIER": "SMALL",
+      "PRED_OW_M": 8.41,
+      "P_LARGE_PCT": 1.5,
+      "BREAKOUT_FLAG": false
+    },
     {
       "MOVIE_ID": 1223,
       "MOVIE_TITLE": "Ebenezer: A Christmas Carol",
@@ -10829,23 +10829,23 @@
       "MOVIE_ID": 1296,
       "MOVIE_TITLE": "Violent Night 2",
       "RELEASE_DATE": "2026-12-04",
-      "PREDICTION_TYPE": "UPCOMING",
+      "PREDICTION_TYPE": "RELEASED",
       "MODEL_VERSION": "V31v7@D3",
       "PRED_TIER": "SMALL",
-      "ACTUAL_TIER": null,
-      "TIER_HIT": null,
+      "ACTUAL_TIER": "SMALL",
+      "TIER_HIT": true,
       "PRED_OW_M": 8.41,
-      "ACTUAL_OW_M": null,
+      "ACTUAL_OW_M": 7.56,
       "BEAR_OW_M": 5.99,
       "BASE_OW_M": 8.41,
       "BULL_OW_M": 12.19,
-      "ABS_ERROR_M": null,
+      "ABS_ERROR_M": 0.85,
       "P_SMALL_PCT": null,
       "P_MID_PCT": null,
       "P_LARGE_PCT": 1.5,
       "BREAKOUT_PCT": 1.5,
       "BREAKOUT_FLAG": false,
-      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $8.4M (SMALL); risk-adjusted $6.8M; range $6.0M to $12.2M. Chance of a $50M+ opening: 2%.",
+      "SUMMARY_TEXT": "Prediction of record, made 3 days before opening with the production model V31 V7. Best estimate $8.4M (SMALL); risk-adjusted $6.8M; range $6.0M to $12.2M. Chance of a $50M+ opening: 2%. Outcome: opened to $7.56M (SMALL) on 3,025 screens vs $8.41M pred; tier called correctly.",
       "BAYES_OW_M": 6.8
     },
     {
@@ -10942,8 +10942,8 @@
     }
   ],
   "meta": {
-    "published_at": "2026-12-04T23:55:00Z",
-    "updated": "December 4, 2026",
+    "published_at": "2026-12-14T17:41:45Z",
+    "updated": "December 14, 2026",
     "review_id": "R-1127-922a37",
     "snapshot": "0779613f844d",
     "model": "V31 V7"
