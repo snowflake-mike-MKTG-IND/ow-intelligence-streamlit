@@ -1,10 +1,42 @@
 {
   "upcoming": [
     {
+      "MOVIE_ID": 1242,
+      "MOVIE_TITLE": "Jumanji: Open World",
+      "RELEASE_DATE": "2026-12-25",
+      "PREDICTION_TYPE": "UPCOMING",
+      "PRED_TIER": "SMALL",
+      "PRED_OW_M": 14.88,
+      "P_LARGE_PCT": 7.4,
+      "BREAKOUT_FLAG": false
+    },
+    {
+      "MOVIE_ID": 1297,
+      "MOVIE_TITLE": "Werwulf",
+      "RELEASE_DATE": "2026-12-25",
+      "PREDICTION_TYPE": "UPCOMING",
+      "PRED_TIER": "SMALL",
+      "PRED_OW_M": 8.47,
+      "P_LARGE_PCT": 3.4,
+      "BREAKOUT_FLAG": false
+    },
+    {
+      "MOVIE_ID": 1350,
+      "MOVIE_TITLE": "Mr. Irrelevant: The John Tuggle Story",
+      "RELEASE_DATE": "2026-12-25",
+      "PREDICTION_TYPE": "UPCOMING",
+      "PRED_TIER": "SMALL",
+      "PRED_OW_M": 8.2,
+      "P_LARGE_PCT": 1.8,
+      "BREAKOUT_FLAG": false
+    }
+  ],
+  "past": [
+    {
       "MOVIE_ID": 1214,
       "MOVIE_TITLE": "Avengers: Doomsday",
       "RELEASE_DATE": "2026-12-18",
-      "PREDICTION_TYPE": "UPCOMING",
+      "PREDICTION_TYPE": "RELEASED",
       "PRED_TIER": "LARGE+",
       "PRED_OW_M": 172.58,
       "P_LARGE_PCT": 94.3,
@@ -14,34 +46,12 @@
       "MOVIE_ID": 1222,
       "MOVIE_TITLE": "Dune: Part Three",
       "RELEASE_DATE": "2026-12-18",
-      "PREDICTION_TYPE": "UPCOMING",
+      "PREDICTION_TYPE": "RELEASED",
       "PRED_TIER": "LARGE+",
       "PRED_OW_M": 140.19,
       "P_LARGE_PCT": 92.6,
       "BREAKOUT_FLAG": false
     },
-    {
-      "MOVIE_ID": 1242,
-      "MOVIE_TITLE": "Jumanji: Open World",
-      "RELEASE_DATE": "2026-12-25",
-      "PREDICTION_TYPE": "UPCOMING",
-      "PRED_TIER": "MID",
-      "PRED_OW_M": 25.48,
-      "P_LARGE_PCT": 6.1,
-      "BREAKOUT_FLAG": false
-    },
-    {
-      "MOVIE_ID": 1297,
-      "MOVIE_TITLE": "Werwulf",
-      "RELEASE_DATE": "2026-12-25",
-      "PREDICTION_TYPE": "UPCOMING",
-      "PRED_TIER": "SMALL",
-      "PRED_OW_M": 14.0,
-      "P_LARGE_PCT": 1.6,
-      "BREAKOUT_FLAG": false
-    }
-  ],
-  "past": [
     {
       "MOVIE_ID": 1296,
       "MOVIE_TITLE": "Violent Night 2",
@@ -10942,8 +10952,8 @@
     }
   ],
   "meta": {
-    "published_at": "2026-12-18T18:00:00Z",
-    "updated": "December 18, 2026",
+    "published_at": "2026-12-23T19:45:00Z",
+    "updated": "December 23, 2026",
     "review_id": "R-1127-922a37",
     "snapshot": "0779613f844d",
     "model": "V31 V7"
